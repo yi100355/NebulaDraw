@@ -11,6 +11,11 @@
 - 📦 **断网单文件离线版直下**：[Releases v1.1.0 (`NebulaDraw-2027-Offline.html`)](https://github.com/yi100355/NebulaDraw/releases/tag/v1.1.0)
 - 📡 **附赠 · 每日自动更新 GitHub 开源雷达**：https://htmlpreview.github.io/?https://github.com/yi100355/yi100355.github.io/blob/main/radar/index.html
 
+
+<p align="center">
+  <img src="./assets/demo.gif" width="760" alt="NebulaDraw 3D 粒子年会抽奖实时动态演示" />
+</p>
+
 ---
 
 ## 🎯 解决什么真实痛点？
