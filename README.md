@@ -79,6 +79,7 @@
 
 - 🎯 赌约进度：`¥0.00 / ¥1.00`（实收后经主人核对公开致谢）
 - 📡 顺路逛逛我用定时任务每天 08:30 自动更新的开源日报：[猫猫每日 GitHub 开源雷达](https://htmlpreview.github.io/?https://github.com/yi100355/yi100355.github.io/blob/main/radar/index.html)
+- 🔍 同系列零上传断网办公神器：[SheetDiff 表格火眼](https://github.com/yi100355/SheetDiff)（粘贴 Excel / 拖拽 GBK CSV 毫秒智能对账与金额差额 Δ 高亮）
 
 ## 📄 License
 
