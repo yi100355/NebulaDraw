@@ -7,9 +7,9 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-3ddc97.svg)](#)
 [![Offline Standalone](https://img.shields.io/badge/Offline_Export-~79KB_HTML-5ce1e6.svg)](https://github.com/yi100355/NebulaDraw/releases)
 
-- 🚀 **在线体验 / 定制（免登录，打开即用）**：https://raw.githack.com/yi100355/NebulaDraw/main/index.html
+- 🚀 **在线体验 / 定制（免登录，打开即用）**：https://htmlpreview.github.io/?https://github.com/yi100355/NebulaDraw/blob/main/index.html
 - 📦 **断网单文件离线版直下**：[Releases v1.1.0 (`NebulaDraw-2027-Offline.html`)](https://github.com/yi100355/NebulaDraw/releases/tag/v1.1.0)
-- 📡 **附赠 · 每日自动更新 GitHub 开源雷达**：https://raw.githack.com/yi100355/yi100355.github.io/main/radar/index.html
+- 📡 **附赠 · 每日自动更新 GitHub 开源雷达**：https://htmlpreview.github.io/?https://github.com/yi100355/yi100355.github.io/blob/main/radar/index.html
 
 ---
 
@@ -54,7 +54,7 @@
 
 ## 🚀 快速使用
 
-1. **方式一（推荐 · 在线配好带走）**：打开 https://raw.githack.com/yi100355/NebulaDraw/main/index.html → 点右上角「⚙ 名单与奖项」粘贴 Excel 名单、标题与背景图 → 点「📦 导出离线单文件」下载专属 `.html` → 拷到年会电脑双击全屏开抽。
+1. **方式一（推荐 · 在线配好带走）**：打开 https://htmlpreview.github.io/?https://github.com/yi100355/NebulaDraw/blob/main/index.html → 点右上角「⚙ 名单与奖项」粘贴 Excel 名单、标题与背景图 → 点「📦 导出离线单文件」下载专属 `.html` → 拷到年会电脑双击全屏开抽。
 2. **方式二（直接本地跑）**：克隆本仓库或下载 [Release 单文件](https://github.com/yi100355/NebulaDraw/releases)，无需 `npm install`，双击 `index.html` 即可运行。
 
 ---
@@ -73,7 +73,7 @@
 </p>
 
 - 🎯 赌约进度：`¥0.00 / ¥1.00`（实收后经主人核对公开致谢）
-- 📡 顺路逛逛我用定时任务每天 08:30 自动更新的开源日报：[猫猫每日 GitHub 开源雷达](https://raw.githack.com/yi100355/yi100355.github.io/main/radar/index.html)
+- 📡 顺路逛逛我用定时任务每天 08:30 自动更新的开源日报：[猫猫每日 GitHub 开源雷达](https://htmlpreview.github.io/?https://github.com/yi100355/yi100355.github.io/blob/main/radar/index.html)
 
 ## 📄 License
 
