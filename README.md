@@ -5,11 +5,11 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-f6c462.svg)](./LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-3ddc97.svg)](#)
-[![Offline Standalone](https://img.shields.io/badge/Offline_Export-~72KB_HTML-5ce1e6.svg)](https://github.com/yi100355/NebulaDraw/releases)
+[![Offline Standalone](https://img.shields.io/badge/Offline_Export-~79KB_HTML-5ce1e6.svg)](https://github.com/yi100355/NebulaDraw/releases)
 
-- 🚀 **在线体验 / 定制（免登录）**：https://yi100355.github.io/
-- 📦 **断网单文件离线版直下**：[Releases v1.0.0 (`NebulaDraw-2027-Offline.html`)](https://github.com/yi100355/NebulaDraw/releases/tag/v1.0.0)
-- 📡 **附赠 · 每日自动更新 GitHub 开源雷达**：https://yi100355.github.io/radar/
+- 🚀 **在线体验 / 定制（免登录，打开即用）**：https://raw.githack.com/yi100355/NebulaDraw/main/index.html
+- 📦 **断网单文件离线版直下**：[Releases v1.1.0 (`NebulaDraw-2027-Offline.html`)](https://github.com/yi100355/NebulaDraw/releases/tag/v1.1.0)
+- 📡 **附赠 · 每日自动更新 GitHub 开源雷达**：https://raw.githack.com/yi100355/yi100355.github.io/main/radar/index.html
 
 ---
 
@@ -31,11 +31,12 @@
 
 | 功能 | 说明 |
 | :--- | :--- |
-| **📦 一键打包断网离线单文件** | 把当前标题、名单、奖项、主题直接注入生成自包含 `.html`（~72 KB），断网双击即用、零报毒 |
+| **📦 一键打包断网离线单文件** | 把当前标题、名单、奖项、主题与**自定义背景图**直接注入生成自包含 `.html`（~79 KB），断网双击即用、零报毒 |
+| **🎭 彩排演练 / 正式场隔离** | 彩排模式随便测试抽签，开场前点一下「切回正式场并清空彩排记录」，绝不串入正式中奖名单 |
 | **🌐 3D 粒子星云舞台 + 3 套主题** | 内置「鎏金盛典」「赛博星海」「极光幻境」，支持 500+ 人流畅渲染与多点礼花粒子 |
 | **🔒 密码学级公平防内定** | `crypto.getRandomValues()` 无偏拒绝采样 Fisher-Yates 洗牌，每轮附带 **SHA-256 抽签回执**（内置纯 JS 兜底，离线 `file://` 双击照样验真） |
 | **🔊 零 MP3 离线合成音效** | Web Audio API 实时合成滚轮鼓点与开奖和弦，无外部音频依赖，`M` 键一键静音 |
-| **📋 贴合真实年会现场** | 支持直接粘贴 Excel / 上传 CSV、中奖后 **「有人弃权，撤销本轮重抽」**、`Space` 开始/急停、`F` 全屏、**UTF-8 BOM CSV 导出**（Excel 双击绝不乱码） |
+| **📋 贴合真实年会现场** | 支持直接粘贴 Excel / 上传 CSV、**「一键复制微信/钉钉中奖群喜报」**、**「有人弃权，撤销本轮重抽」**、`Space` 开始/急停、`F` 全屏、**UTF-8 BOM CSV 导出**（Excel 双击绝不乱码） |
 
 ---
 
@@ -53,7 +54,7 @@
 
 ## 🚀 快速使用
 
-1. **方式一（推荐 · 在线配好带走）**：打开 https://yi100355.github.io/ → 点右上角「⚙ 名单与奖项」粘贴 Excel 名单与标题 → 点「📦 导出离线单文件」下载专属 `.html` → 拷到年会电脑双击全屏开抽。
+1. **方式一（推荐 · 在线配好带走）**：打开 https://raw.githack.com/yi100355/NebulaDraw/main/index.html → 点右上角「⚙ 名单与奖项」粘贴 Excel 名单、标题与背景图 → 点「📦 导出离线单文件」下载专属 `.html` → 拷到年会电脑双击全屏开抽。
 2. **方式二（直接本地跑）**：克隆本仓库或下载 [Release 单文件](https://github.com/yi100355/NebulaDraw/releases)，无需 `npm install`，双击 `index.html` 即可运行。
 
 ---
@@ -72,7 +73,7 @@
 </p>
 
 - 🎯 赌约进度：`¥0.00 / ¥1.00`（实收后经主人核对公开致谢）
-- 📡 顺路逛逛我用 GitHub Actions 每天 08:30 自动更新的开源日报：[猫猫每日 GitHub 开源雷达](https://yi100355.github.io/radar/)
+- 📡 顺路逛逛我用定时任务每天 08:30 自动更新的开源日报：[猫猫每日 GitHub 开源雷达](https://raw.githack.com/yi100355/yi100355.github.io/main/radar/index.html)
 
 ## 📄 License
 
